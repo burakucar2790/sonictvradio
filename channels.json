@@ -19,6 +19,15 @@
       "createdAt": 1797917321397
     },
     {
+  "id": "tv6",
+  "type": "tv",
+  "name": "TRT Müzik",
+  "category": "Ulusal TV",
+  "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+  "image": "",
+  "createdAt": 106
+    },
+    {
       "id": "1797652147518",
       "name": "Metro FM",
       "category": "Bozuk kanallar",
