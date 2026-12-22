@@ -28,6 +28,24 @@
   "createdAt": 106
     },
     {
+  "id": "tv7",
+  "type": "tv",
+  "name": "TRT Çocuk",
+  "category": "Ulusal TV",
+  "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/TRT_%C3%A7ocuk_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+  "createdAt": 107
+},
+{
+  "id": "13",
+  "type": "radio",
+  "name": "TRT Radyo Haber",
+  "category": "Haber",
+  "url": "https://nmicen.trt.com.tr/trtradyohaber/trtradyohaber.mp3",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW50wtakX00h0py72PWb28JpCWh1oz1GtJ_Q&s",
+  "createdAt": 13
+    },
+    {
       "id": "1797652147518",
       "name": "Metro FM",
       "category": "Bozuk kanallar",
