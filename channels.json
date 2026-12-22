@@ -1,0 +1,232 @@
+{
+  "stations": [
+    {
+      "id": "1797652201090",
+      "name": "Number One FM",
+      "category": "Bozuk kanallar",
+      "url": "https://muzikliste.blogspot.com/2017/01/number-one-fm.html",
+      "image": "https://www.numberone.com.tr/wp-content/uploads/2015/12/N1_FM-1.png",
+      "createdAt": 1797652201090
+    },
+    {
+      "id": "1797652147518",
+      "name": "Metro FM",
+      "category": "Bozuk kanallar",
+      "url": "http://provisioning.streamtheworld.com/pls/METRO_FMAAC.pls",
+      "image": "https://pbs.twimg.com/profile_images/1815750726166933504/SZTZp0Wk_400x400.jpg",
+      "createdAt": 1797652147518
+    },
+    {
+      "id": "1797652039274",
+      "name": "Kral Pop FM",
+      "category": "Türkçe Pop",
+      "url": "http://46.20.3.201:80/",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ2Cg_WuCYUZ8IdDQtREL25RVsK8jTU8GqEyg3Lbu0A6ENEh4wTIzSl2Q&s=10",
+      "createdAt": 1797652039274
+    },
+    {
+      "id": "1797651949448",
+      "name": "Kral FM",
+      "category": "Arabesk",
+      "url": "http://46.20.3.204:80/",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT4WYw5NW_YUiKEogR-afxnFxNwhQVa5cfU5_dfycCoGt-wXyaN2ClBPhs&s=10",
+      "createdAt": 1797651949448
+    },
+    {
+      "id": "1797651895908",
+      "name": "Kordon FM",
+      "category": "Bozuk kanallar",
+      "url": "http://38.96.148.39:8588",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXpWWicKPU4PtBR7ryi-JAQdMFhWh_CLjNrH83Jbb-_AS8Yf4NImHDOTVj&s=10",
+      "createdAt": 1797651895908
+    },
+    {
+      "id": "1797651774668",
+      "name": "Kafa radyo",
+      "category": "Bozuk kanallar",
+      "url": "https://muzikliste.blogspot.com/2019/03/kafa-radyo.html",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0XKAFdw1d9Mw7BrdpJaugTYvAufzgGEvFzdxhGn6GUA&s",
+      "createdAt": 1797651774668
+    },
+    {
+      "id": "1797651715649",
+      "name": "Joy Türk",
+      "category": "Bozuk kanallar",
+      "url": "http://provisioning.streamtheworld.com/pls/JOY_TURKAAC.pls",
+      "image": "https://mediacdns.karnaval.com/media/album_media/3572/albumcover_400x400/cover_3572.jpg?v=180413080322",
+      "createdAt": 1797651715649
+    },
+    {
+      "id": "1797651648650",
+      "name": "Joy FM",
+      "category": "Bozuk kanallar",
+      "url": "http://provisioning.streamtheworld.com/pls/JOY_FMAAC.pls",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRQNW_4jsMHOtT-MzDqO4Nimg5nU7AJAvcIabav8SqWY5NsyacDFh0Eqbf&s=10",
+      "createdAt": 1797651648650
+    },
+    {
+      "id": "1797651500634",
+      "name": "İstanbul FM",
+      "category": "Bozuk kanallar",
+      "url": "http://45.32.154.169:9300/",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTiLGOHFLUYUCadwkhCgwuTH9SeQKxwJiyFXDvIYAASw&s=10",
+      "createdAt": 1797651500634
+    },
+    {
+      "id": "1797651419156",
+      "name": "İmdat FM",
+      "category": "Bozuk kanallar",
+      "url": "http://38.96.148.39:8788/",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyv4i0momtsV4sRInaFSwbevCozJcx4pAgzcEAh6fNQA&s",
+      "createdAt": 1797651419156
+    },
+    {
+      "id": "1797651302837",
+      "name": "Best FM",
+      "category": "Türkçe Pop",
+      "url": "http://46.20.7.125/listen.pls",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGwcy0V8VuDV_b_QUg1cGB_p7v_4SoDt52KTJbaPE8HcClFUqW8Zr2-cRk&s=10",
+      "createdAt": 1797651302837
+    },
+    {
+      "id": "1797651242201",
+      "name": "Baba radyo",
+      "category": "Arabesk",
+      "url": "http://37.247.98.7:80/;stream.mp3",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmA2_3t494wzZtcsDr_tR6v7LnY2i7OItiFVv3YY4dBLrJymZ8O5WyPaw&s=10",
+      "createdAt": 1797651242201
+    },
+    {
+      "id": "1797625085520",
+      "name": "Alem FM",
+      "category": "Türkçe Pop",
+      "url": "http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8",
+      "image": "https://media2.giphy.com/avatars/alemfm/JBnuJVfQAhJ4.png",
+      "createdAt": 1797625085520
+    },
+    {
+      "id": "1",
+      "name": "TRT FM",
+      "category": "Bozuk kanallar",
+      "url": "https://nmicen.trt.com.tr/trtfm/trtfm.mp3",
+      "image": "",
+      "createdAt": 1
+    },
+    {
+      "id": "2",
+      "name": "TRT Radyo 1",
+      "category": "Bozuk kanallar",
+      "url": "https://nmicen.trt.com.tr/trtradyo1/trtradyo1.mp3",
+      "image": "",
+      "createdAt": 2
+    },
+    {
+      "id": "3",
+      "name": "TRT Türkü",
+      "category": "Bozuk kanallar",
+      "url": "https://nmicen.trt.com.tr/trtturku/trtturku.mp3",
+      "image": "",
+      "createdAt": 3
+    },
+    {
+      "id": "4",
+      "name": "TRT Nağme",
+      "category": "Bozuk kanallar",
+      "url": "https://nmicen.trt.com.tr/trtnagme/trtnagme.mp3",
+      "image": "",
+      "createdAt": 4
+    },
+    {
+      "id": "5",
+      "name": "Power Türk",
+      "category": "Türkçe Pop",
+      "url": "https://live.powerapp.com.tr/powerturk/mpeg/icecast.audio",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbz1_9BpcdZwMnUoHcELpAoa9tfnmVUr1B6wzc11_8SsOoWqmlXHXt8CI&s=10",
+      "createdAt": 5
+    },
+    {
+      "id": "6",
+      "name": "Power FM",
+      "category": "Bozuk kanallar",
+      "url": "https://live.powerapp.com.tr/powerfm/mpeg/icecast.audio",
+      "image": "",
+      "createdAt": 6
+    },
+    {
+      "id": "7",
+      "name": "Power Love",
+      "category": "Türkçe Slow",
+      "url": "https://live.powerapp.com.tr/powerlove/mpeg/icecast.audio",
+      "image": "https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_36.png?v=14",
+      "createdAt": 7
+    },
+    {
+      "id": "8",
+      "name": "Joy Türk",
+      "category": "Bozuk kanallar",
+      "url": "https://provisioning.streamtheworld.com/pls/JOY_TURKAAC.pls",
+      "image": "",
+      "createdAt": 8
+    },
+    {
+      "id": "9",
+      "name": "Süper FM",
+      "category": "Türkçe Pop",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
+      "image": "https://upload.wikimedia.org/wikipedia/tr/f/ff/S%C3%BCper_FM_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+      "createdAt": 9
+    },
+    {
+      "id": "10",
+      "name": "Metro FM",
+      "category": "Yabancı",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC",
+      "image": "https://pbs.twimg.com/profile_images/1815750726166933504/SZTZp0Wk_400x400.jpg",
+      "createdAt": 10
+    },
+    {
+      "id": "11",
+      "name": "Kral FM",
+      "category": "Bozuk kanallar",
+      "url": "https://dygedge.radyotvonline.net/kralfm/playlist.m3u8",
+      "image": "",
+      "createdAt": 11
+    },
+    {
+      "id": "12",
+      "name": "Best FM",
+      "category": "Bozuk kanallar",
+      "url": "https://bestfm.radyotvonline.net/bestfm",
+      "image": "",
+      "createdAt": 12
+    }
+  ],
+  "folders": [
+    {
+      "id": "fav",
+      "name": "Favori Listem",
+      "stationIds": [
+        "1",
+        "5"
+      ]
+    }
+  ],
+  "categories": [
+    "Türkçe Pop",
+    "Türkçe Slow",
+    "Haber",
+    "Türkü & Halk",
+    "Arabesk",
+    "Yabancı",
+    "Diğer",
+    "Yabancı Pop",
+    "Bozuk kanallar"
+  ],
+  "hiddenCategories": [
+    "Bozuk kanallar"
+  ],
+  "theme": "dark",
+  "view": "list",
+  "sort": "custom",
+  "sidebarWidth": 250
+}
