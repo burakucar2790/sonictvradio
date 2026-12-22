@@ -8,6 +8,15 @@
       "image": "https://www.numberone.com.tr/wp-content/uploads/2015/12/N1_FM-1.png",
       "createdAt": 1797652201090
     },
+       {
+      "id": "1797917321396",
+      "type": "tv",
+      "name": "AHaber",
+      "category": "Ulusal TV",
+      "url": "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original",
+      "createdAt": 1797917321397
+    },
     {
       "id": "1797652147518",
       "name": "Metro FM",
